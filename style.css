@@ -1,69 +1,184 @@
-@import url('https://fonts.googleapis.com/css2?family=Montserrat:ital,wght@0,100..900;1,100..900&family=Oswald:wght@200..700&family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
-
 * {
     margin: 0;
     padding: 0;
     box-sizing: border-box;
-    font-family: 'montserrat', sans-serif;
+    font-family: Arial, sans-serif;
 }
 
 body {
-    background-image: url("pd.png");
-    font-family: Arial, sans-serif;
-    color: rgb(12, 10, 10);
+    background-image: url('pd.png');
+    background-color: #f5f6fa;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    color: #222;
+    min-height: 100vh;
     display: flex;
     justify-content: center;
     align-items: center;
-    height: 100vh;
-
+    padding: 24px;
 }
 
+.card {
+    width: min(100%, 520px);
+    background: white;
+    border: 1px solid #d7dbe6;
+    border: 1px solid #d7dbe6;
+    border-radius: 16px;
+    padding: 20px;
+}
 
-container {
+.container {
     text-align: center;
-    background: #e4bbbb;
-    padding: 30px;
-    border-radius: 20px;
-    box-shadow: 0 10px 30px rgba(7, 11, 11, 0.5);
-    width: 350px;
+    margin-bottom: 18px;
 }
 
-
-.container-header h2 {
-    margin-bottom: 20px;
-    font-size: 28px;
+h1 {
+    font-size: 24px;
+    margin-bottom: 12px;
 }
 
 .score-board {
     display: flex;
     justify-content: space-between;
-    align-items: center;
-    margin: 20px 0;
-    background: #91a5e6;
-    padding: 10px;
-    border-radius: 10px;
+    gap: 10px;
+    flex-wrap: wrap;
+    background: #f0f4ff;
+    border: 1px solid #d4dceb;
+    border-radius: 12px;
+    padding: 12px;
+    margin-bottom: 18px;
 }
 
 .score-board h4 {
-    font-size: 14px;
+    font-size: 0.95rem;
+    color: #1a2641;
+    width: 100%;
 }
+
+.divider-vertical {
+    width: 1px;
+    background: #c7d1e1;
+    height: 30px;
+    margin: 0 8px;
+}
+
 .game-table {
     width: 100%;
     border-collapse: collapse;
-    margin-bottom: 20px;
-    align-items: center;
+    margin-bottom: 18px;
+}
+
+.game-table th,
+.game-table td {
+    border: 1px solid #c7cdd6;
+    padding: 10px;
+    font-size: 0.95rem;
+}
+
+.game-table th {
+    background: #4b73e6;
+    color: #ffffff;
+}
+
+.game-table tr:nth-child(even) {
+    background: #f7f8fb;
+}
+
+.game-table tr:nth-child(odd) {
+    background: #ffffff;
+}
+
+.game-table td:first-child {
+    font-weight: 600;
+    color: #2b374f;
+}
+
+.choices {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    flex-wrap: wrap;
+    margin-top: 12px;
+}
+
+.choices button {
+    min-width: 120px;
+    padding: 10px 14px;
+    border: none;
+    border-radius: 10px;
+    font-size: 1rem;
+    font-weight: 700;
+    color: #ffffff;
+    cursor: pointer;
+    transition: transform 0.15s ease, opacity 0.15s ease;
+}
+
+.choices button.cooperate {
+    background: #28a745;
+}
+
+.choices button.betray {
+    background: #dc3545;
+}
+
+.choices button:hover {
+    transform: translateY(-1px);
+    opacity: 0.95;
+}
+
+.round-result {
     text-align: center;
-border:#091288;
-border-radius: 50px;
- 
-}
-tr {
- color: rgb(236, 236, 236);   
+    padding: 10px 12px;
+    border-radius: 10px;
+    font-weight: 700;
+    margin: 14px auto 0;
+    max-width: 100%;
+    display: inline-block;
 }
 
-h1 {
-text-align: center;
-color: rgb(255, 4, 54);
-height: 10vh;
-
+.round-result.good {
+    background: #e6f9ed;
+    color: #155724;
 }
+
+.round-result.bad {
+    background: #fde2e5;
+    color: #721c24;
+}
+
+.history-list {
+    list-style: none;
+    margin: 16px 0 0;
+    padding: 0;
+}
+
+.history-list li {
+    background: #f7f8fb;
+    border: 1px solid #d7dbe6;
+    border-radius: 10px;
+    padding: 10px 12px;
+    font-size: 0.95rem;
+    margin-bottom: 10px;
+}
+
+.history-list li strong {
+    display: block;
+    margin-bottom: 6px;
+}
+
+.reset-button {
+    margin-top: 14px;
+    background: #6c757d;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    padding: 10px 14px;
+    cursor: pointer;
+    width: 100%;
+}
+
+.reset-button:hover {
+    opacity: 0.9;
+}
+
