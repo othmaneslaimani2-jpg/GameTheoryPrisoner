@@ -13,7 +13,7 @@
   <div class="container">
     <h1><b>Prisoners Game</b></h1>
     
-<table border="1">
+<table class="game-table" border="1">
   <tr>
     <th></th>
     <th>Computer Cooperates</th>
@@ -31,7 +31,14 @@
   </tr>
 </table>
   </div>
-
+<section class="score-board">
+            <h4>years <span class="score-years-text">0</span></h4>
+            <div class="divider-vertical"></div>
+            <h4>years <span class="score-years-text">0</span></h4>
+            <div class="divider-vertical"></div>
+            <h4>round <span class="score-round-text">0</span></h4>
+            
+        </section>
   <div class="choices">
   <button onclick="playGame('Cooperates')" title="Cooperates">🤝</button>
     <button onclick="playGame('Betrays')" title="Betrays">🫵</button>
